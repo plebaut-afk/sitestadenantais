@@ -1,8 +1,270 @@
 import glob
 import json
 import os
+import re
+import unicodedata
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+
+POULE_CLUBS = [
+    {"id": "stade-nantais", "name": "Stade Nantais", "aliases": ["stade nantais", "nantes", "sn"]},
+    {"id": "annonay", "name": "Annonay", "aliases": ["annonay", "csa", "ano"]},
+    {"id": "drancy", "name": "Drancy", "aliases": ["drancy", "udsd", "drancy saint denis", "dra"]},
+    {"id": "floirac", "name": "Floirac", "aliases": ["floirac", "cmf", "flo"]},
+    {"id": "geneve", "name": "Genève", "aliases": ["geneve", "servette", "srcg", "gen"]},
+    {"id": "langon", "name": "Langon", "aliases": ["langon", "sl", "lan"]},
+    {"id": "macon", "name": "Mâcon", "aliases": ["macon", "as m", "mac"]},
+    {"id": "marmande", "name": "Marmande", "aliases": ["marmande", "usm", "mar"]},
+    {"id": "rumilly", "name": "Rumilly", "aliases": ["rumilly", "rcsr", "rum"]},
+    {"id": "saint-medard", "name": "Saint-Médard", "aliases": ["saint medard", "smrc", "smd"]},
+    {"id": "salles", "name": "Salles", "aliases": ["salles", "uss", "sal"]},
+    {"id": "stade-metropolitain", "name": "Stade Métropolitain", "aliases": ["stade metropolitain", "asv", "sme", "villeurbanne"]},
+]
+
+
+def norm(val):
+    if not val:
+        return ""
+    s = unicodedata.normalize("NFD", str(val))
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    s = re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+    return s
+
+
+def resolve_club(raw_name):
+    n = norm(raw_name)
+    if not n:
+        return {"id": "inconnu", "name": "Non précisée"}
+    if n == "dra":
+        return {"id": "drancy", "name": "Drancy"}
+    for club in POULE_CLUBS:
+        for alias in club["aliases"]:
+            na = norm(alias)
+            if n == na or (len(na) >= 3 and na in n):
+                return {"id": club["id"], "name": club["name"]}
+    slug = re.sub(r"\s+", "-", n)
+    return {"id": "club-" + slug, "name": str(raw_name).strip()}
+
+
+def parse_round(val):
+    if not val:
+        return None
+    s = str(val).strip()
+    m = re.search(r"(\d+)\s*(?:e|ème|ère)?\s*journ[ée]e", s, re.IGNORECASE)
+    if m:
+        return "J" + str(int(m.group(1)))
+    m = re.search(r"(?:^|\s|_)J\s*0*(\d+)(?:\s|_|$)", s, re.IGNORECASE)
+    if m:
+        return "J" + str(int(m.group(1)))
+    return None
+
+
+def is_marked_point(pt):
+    labels = pt["labels"]
+    q = norm(labels.get("Qualité", ""))
+    fin = norm(labels.get("Fin d'action", ""))
+    res = norm(labels.get("Résultat", "") or labels.get("Resultat", ""))
+    all_text = norm(" ".join(labels.values()))
+    return (
+        q == "positif"
+        or "marque" in fin
+        or "marque" in res
+        or "marque" in all_text
+    )
+
+
+def parse_xml_file(xml_path):
+    file_name = os.path.basename(xml_path)
+    tree = ET.parse(xml_path)
+    root = tree.getroot()
+
+    header_node = root.find(".//TechSport")
+    header_text = (header_node.text or "").strip() if header_node is not None else ""
+    match_label = re.sub(r"\.xml$", "", file_name, flags=re.IGNORECASE)
+    if header_text:
+        m = re.search(r"Match\s*:\s*(.+?)(?:\s*-\s*Export|$)", header_text, re.IGNORECASE)
+        match_label = m.group(1).strip() if m else header_text
+
+    round_name = parse_round(match_label) or parse_round(header_text) or parse_round(file_name) or "Hors J"
+
+    all_inst = root.findall(".//instance")
+    with_per = [n for n in all_inst if n.find("periode") is not None]
+    active_nodes = with_per if with_per else all_inst
+
+    parsed = []
+    for idx, node in enumerate(active_nodes):
+        id_node = node.find("ID") if node.find("ID") is not None else node.find("id")
+        per_node = node.find("periode")
+        start_node = node.find("start")
+        end_node = node.find("end")
+        code_node = node.find("code")
+
+        inst_id = (id_node.text or str(idx + 1)).strip() if id_node is not None else str(idx + 1)
+        per = (per_node.text or "1").strip() if per_node is not None else "1"
+        try:
+            start = float((start_node.text or "0").strip()) if start_node is not None else 0.0
+        except ValueError:
+            start = 0.0
+        try:
+            end = float((end_node.text or str(start)).strip()) if end_node is not None else start
+        except ValueError:
+            end = start
+        code = (code_node.text or "").strip() if code_node is not None else ""
+
+        labels = {}
+        for lbl in node.findall("label"):
+            g_node = lbl.find("group")
+            t_node = lbl.find("text")
+            g = (g_node.text or "").strip() if g_node is not None else ""
+            t = (t_node.text or "").strip() if t_node is not None else ""
+            if g and t:
+                labels[g] = t
+
+        parsed.append({"id": inst_id, "per": per, "start": start, "end": end, "code": code, "labels": labels})
+
+    pts_instances = [p for p in parsed if norm(p["labels"].get("Evenement", "")) == "points"]
+    used_pts = set()
+
+    sz_raw = [
+        p
+        for p in parsed
+        if "entree dans les 22" in norm(p["labels"].get("Critère 4", ""))
+        or re.match(r"^sz(\s+.*)?$", p["code"], re.IGNORECASE)
+    ]
+
+    sz_events = []
+    for idx, sz in enumerate(sz_raw):
+        club = resolve_club(sz["labels"].get("Equipe") or sz["code"].split(" - ")[0])
+        c4 = norm(sz["labels"].get("Critère 4", ""))
+        c1_sz = norm(sz["labels"].get("Critère 1", ""))
+        c6 = (sz["labels"].get("Critère 6", "") or "").strip()
+        fin = (sz["labels"].get("Fin d'action", "") or "").strip()
+        nc6 = norm(c6)
+        nfin = norm(fin)
+
+        is_positive = (
+            nc6.startswith("essai")
+            or nc6.startswith("penalite")
+            or "marque" in nfin
+            or "cpp obtenu" in nfin
+            or (nc6.startswith("cpp") and not nc6.startswith("cpp vs"))
+        )
+
+        next_same_start = float("inf")
+        for j in range(idx + 1, len(sz_raw)):
+            nxt_club = resolve_club(sz_raw[j]["labels"].get("Equipe") or sz_raw[j]["code"].split(" - ")[0])
+            if nxt_club["id"] == club["id"]:
+                next_same_start = sz_raw[j]["start"]
+                break
+
+        points = 0
+        is_entree_22 = "entree dans les 22" in c4
+        has_essai_c1 = "essai" in c1_sz or nc6.startswith("essai")
+
+        if is_entree_22 and has_essai_c1:
+            is_pen_try = "penalite" in c1_sz or "penalite" in nc6 or "penalite" in nfin
+            points += 7 if is_pen_try else 5
+
+            for pt in pts_instances:
+                if pt["id"] in used_pts:
+                    continue
+                pt_club = resolve_club(pt["labels"].get("Equipe") or pt["code"].split(" - ")[0])
+                if pt_club["id"] != club["id"] or pt["per"] != sz["per"]:
+                    continue
+                nc1 = norm(pt["labels"].get("Critère 1", ""))
+                if "essai" in nc1 and (sz["start"] - 10) <= pt["start"] <= min(sz["end"] + 25, next_same_start):
+                    used_pts.add(pt["id"])
+
+            transfo_found = None
+            for pt in pts_instances:
+                if pt["id"] in used_pts:
+                    continue
+                pt_club = resolve_club(pt["labels"].get("Equipe") or pt["code"].split(" - ")[0])
+                if pt_club["id"] != club["id"] or pt["per"] != sz["per"]:
+                    continue
+                nc1 = norm(pt["labels"].get("Critère 1", ""))
+                if "transfo" in nc1 and (sz["end"] - 5) <= pt["start"] <= (sz["end"] + 70) and is_marked_point(pt):
+                    transfo_found = pt
+                    break
+
+            if transfo_found is not None:
+                used_pts.add(transfo_found["id"])
+                points += 2
+
+        is_cpp_3pts = "cpp 3" in nc6 or "cpp 3" in nc6 or "cpp + 3" in nc6 or nc6 == "cpp 3pts"
+        pen_point_found = None
+        for pt in pts_instances:
+            if pt["id"] in used_pts:
+                continue
+            pt_club = resolve_club(pt["labels"].get("Equipe") or pt["code"].split(" - ")[0])
+            if pt_club["id"] != club["id"] or pt["per"] != sz["per"]:
+                continue
+            nc1 = norm(pt["labels"].get("Critère 1", ""))
+            if ("penalite" in nc1 or "drop" in nc1) and (sz["start"] - 5) <= pt["start"] <= min(sz["end"] + 70, next_same_start) and is_marked_point(pt):
+                pen_point_found = pt
+                break
+
+        if is_cpp_3pts or pen_point_found is not None:
+            if pen_point_found is not None:
+                used_pts.add(pen_point_found["id"])
+            if points < 3 or not is_entree_22:
+                points = 3
+
+        sz_events.append(
+            {
+                "clubId": club["id"],
+                "clubName": club["name"],
+                "round": round_name,
+                "fileName": file_name,
+                "matchLabel": match_label,
+                "points": points,
+                "isPositive": is_positive,
+            }
+        )
+
+    melee_events = []
+    faute_events = []
+    for p in parsed:
+        ev = norm(p["labels"].get("Evenement", ""))
+        nc = norm(p["code"])
+        if ev == "melee" or "melee" in nc:
+            club = resolve_club(p["labels"].get("Equipe") or p["code"].split(" - ")[0])
+            c1 = (p["labels"].get("Critère 1", "") or "").strip()
+            nc1 = norm(c1)
+            melee_events.append(
+                {
+                    "clubId": club["id"],
+                    "clubName": club["name"],
+                    "round": round_name,
+                    "fileName": file_name,
+                    "matchLabel": match_label,
+                    "isWon": nc1.startswith("gagne"),
+                    "isLost": nc1.startswith("perdu"),
+                }
+            )
+        if ev.startswith("faute r") or "faute reglement" in nc:
+            club = resolve_club(p["labels"].get("Equipe") or p["code"].split(" - ")[0])
+            c4_raw = (p["labels"].get("Critère 4", "") or "").strip()
+            faute_events.append(
+                {
+                    "clubId": club["id"],
+                    "clubName": club["name"],
+                    "round": round_name,
+                    "fileName": file_name,
+                    "matchLabel": match_label,
+                    "motif": c4_raw if c4_raw else "Non renseignée",
+                }
+            )
+
+    file_meta = {
+        "name": file_name,
+        "matchLabel": match_label,
+        "round": round_name,
+        "szCount": len(sz_events),
+        "meleeCount": len(melee_events),
+        "fauteCount": len(faute_events),
+    }
+    return file_meta, sz_events, melee_events, faute_events
 
 
 def load_existing_json(path):
@@ -27,31 +289,42 @@ def main():
     db = load_existing_json(output_path)
 
     xml_files = sorted(glob.glob("xml-matchs/**/*.xml", recursive=True))
-    parsed_files = []
+    existing_files = [f for f in db.get("files", []) if isinstance(f, dict)]
+    existing_sz = [e for e in db.get("szEvents", []) if isinstance(e, dict)]
+    existing_melee = [e for e in db.get("meleeEvents", []) if isinstance(e, dict)]
+    existing_fautes = [e for e in db.get("fauteEvents", []) if isinstance(e, dict)]
+
+    xml_names = {os.path.basename(xf) for xf in xml_files}
+
+    # Conserver les matchs déjà présents dans le JSON initial qui ne sont pas redéposés dans xml-matchs/
+    kept_files = [f for f in existing_files if f.get("name") not in xml_names]
+    kept_sz = [e for e in existing_sz if e.get("fileName") not in xml_names]
+    kept_melee = [e for e in existing_melee if e.get("fileName") not in xml_names]
+    kept_fautes = [e for e in existing_fautes if e.get("fileName") not in xml_names]
+
+    new_files = []
+    new_sz = []
+    new_melee = []
+    new_fautes = []
+    indexed_summary = []
 
     for xf in xml_files:
         try:
-            tree = ET.parse(xf)
-            root = tree.getroot()
-            instances_count = len(root.findall(".//instance"))
-            parsed_files.append(
-                {
-                    "name": os.path.basename(xf),
-                    "path": xf,
-                    "instances": instances_count,
-                }
-            )
+            f_meta, s_ev, m_ev, fr_ev = parse_xml_file(xf)
+            new_files.append(f_meta)
+            new_sz.extend(s_ev)
+            new_melee.extend(m_ev)
+            new_fautes.extend(fr_ev)
+            indexed_summary.append({"name": f_meta["name"], "round": f_meta["round"], "szCount": f_meta["szCount"]})
         except Exception as exc:
-            parsed_files.append(
-                {
-                    "name": os.path.basename(xf),
-                    "path": xf,
-                    "error": str(exc),
-                }
-            )
+            indexed_summary.append({"name": os.path.basename(xf), "error": str(exc)})
 
     db["updatedAt"] = datetime.now(timezone.utc).isoformat()
-    db["xmlFilesIndexed"] = parsed_files
+    db["files"] = kept_files + new_files
+    db["szEvents"] = kept_sz + new_sz
+    db["meleeEvents"] = kept_melee + new_melee
+    db["fauteEvents"] = kept_fautes + new_fautes
+    db["xmlFilesIndexed"] = indexed_summary
 
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(db, f, ensure_ascii=False, indent=2)
