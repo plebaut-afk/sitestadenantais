@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "competition": "Nationale 2 - Poule 1",
-  "updatedAt": "2026-11-30T09:10:40.081341+00:00",
+  "updatedAt": "2026-11-30T09:23:21.827440+00:00",
   "files": [
     {
       "name": "Export261010_ASV-UDSD_collectif.xml",
@@ -354,6 +354,14 @@
       "szCount": 23,
       "meleeCount": 15,
       "fauteCount": 29
+    },
+    {
+      "name": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "round": "J10",
+      "szCount": 16,
+      "meleeCount": 22,
+      "fauteCount": 13
     }
   ],
   "szEvents": [
@@ -7268,6 +7276,150 @@
       "matchLabel": "Salles 15 VS 17 Nantes - 15/11/2026 - 9 ème journée Nationale 2",
       "points": 0,
       "isPositive": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
     }
   ],
   "meleeEvents": [
@@ -11716,6 +11868,204 @@
       "matchLabel": "Salles 15 VS 17 Nantes - 15/11/2026 - 9 ème journée Nationale 2",
       "isWon": true,
       "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
     }
   ],
   "fauteEvents": [
@@ -19974,6 +20324,110 @@
       "fileName": "Export261115_SAL-NAN_collectif.xml",
       "matchLabel": "Salles 15 VS 17 Nantes - 15/11/2026 - 9 ème journée Nationale 2",
       "motif": "Mêlée"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Lâche pas"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Escorte/repli"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Talonne"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
     }
   ],
   "toucheRows": [
@@ -29373,8 +29827,8 @@
   "xmlFilesIndexed": [
     {
       "name": "Export261128_NAN-ASV_collectif.xml",
-      "path": "xml-matchs/Export261128_NAN-ASV_collectif.xml",
-      "instances": 3050
+      "round": "J10",
+      "szCount": 16
     }
   ]
 }
