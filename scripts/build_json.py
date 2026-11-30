@@ -1,35 +1,61 @@
-name: Mise à jour JSON depuis XML
+import glob
+import json
+import os
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
 
-on:
-  push:
-    paths:
-      - 'xml-matchs/**'
-  workflow_dispatch:
 
-permissions:
-  contents: write
+def load_existing_json(path):
+    if os.path.exists(path):
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            if isinstance(data, dict):
+                return data
+    return {
+        "version": "2.0",
+        "competition": "Nationale 2 - Poule 1",
+        "files": [],
+        "szEvents": [],
+        "meleeEvents": [],
+        "fauteEvents": [],
+        "toucheRows": [],
+    }
 
-jobs:
-  build-json:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Récupérer le dépôt
-        uses: actions/checkout@v4
 
-      - name: Installer Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
+def main():
+    output_path = "saison-nationale2-poule1.json"
+    db = load_existing_json(output_path)
 
-      - name: Compiler les XML en JSON
-        run: python scripts/build_json.py
+    xml_files = sorted(glob.glob("xml-matchs/**/*.xml", recursive=True))
+    parsed_files = []
 
-      - name: Enregistrer le JSON mis à jour dans le dépôt
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add saison-nationale2-poule1.json
-          if ! git diff --staged --quiet; then
-            git commit -m "Mise à jour automatique saison-nationale2-poule1.json depuis XML"
-            git push
-          fi
+    for xf in xml_files:
+        try:
+            tree = ET.parse(xf)
+            root = tree.getroot()
+            instances_count = len(root.findall(".//instance"))
+            parsed_files.append(
+                {
+                    "name": os.path.basename(xf),
+                    "path": xf,
+                    "instances": instances_count,
+                }
+            )
+        except Exception as exc:
+            parsed_files.append(
+                {
+                    "name": os.path.basename(xf),
+                    "path": xf,
+                    "error": str(exc),
+                }
+            )
+
+    db["updatedAt"] = datetime.now(timezone.utc).isoformat()
+    db["xmlFilesIndexed"] = parsed_files
+
+    with open(output_path, "w", encoding="utf-8") as f:
+        json.dump(db, f, ensure_ascii=False, indent=2)
+
+
+if __name__ == "__main__":
+    main()
