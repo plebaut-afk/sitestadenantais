@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "competition": "Nationale 2 - Poule 1",
-  "updatedAt": "2026-11-30T09:09:57.562652+00:00",
+  "updatedAt": "2026-11-30T09:10:40.081341+00:00",
   "files": [
     {
       "name": "Export261010_ASV-UDSD_collectif.xml",
@@ -29370,5 +29370,11 @@
       "isTank": false
     }
   ],
-  "xmlFilesIndexed": []
+  "xmlFilesIndexed": [
+    {
+      "name": "Export261128_NAN-ASV_collectif.xml",
+      "path": "xml-matchs/Export261128_NAN-ASV_collectif.xml",
+      "instances": 3050
+    }
+  ]
 }
