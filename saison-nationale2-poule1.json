@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "competition": "Nationale 2 - Poule 1",
-  "updatedAt": "2026-11-30T09:23:21.827440+00:00",
+  "updatedAt": "2026-12-01T05:45:25.063026+00:00",
   "files": [
     {
       "name": "Export261010_ASV-UDSD_collectif.xml",
@@ -362,6 +362,22 @@
       "szCount": 16,
       "meleeCount": 22,
       "fauteCount": 13
+    },
+    {
+      "name": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "round": "J10",
+      "szCount": 19,
+      "meleeCount": 12,
+      "fauteCount": 20
+    },
+    {
+      "name": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "round": "J10",
+      "szCount": 21,
+      "meleeCount": 5,
+      "fauteCount": 24
     }
   ],
   "szEvents": [
@@ -7420,6 +7436,366 @@
       "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
       "points": 7,
       "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 3,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
     }
   ],
   "meleeEvents": [
@@ -12064,6 +12440,159 @@
       "round": "J10",
       "fileName": "Export261128_NAN-ASV_collectif.xml",
       "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
       "isWon": false,
       "isLost": true
     }
@@ -20428,6 +20957,358 @@
       "fileName": "Export261128_NAN-ASV_collectif.xml",
       "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
       "motif": "Maul"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Côté"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Anti-jeu"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Lâche pas"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Garde"
     }
   ],
   "toucheRows": [
@@ -29829,6 +30710,16 @@
       "name": "Export261128_NAN-ASV_collectif.xml",
       "round": "J10",
       "szCount": 16
+    },
+    {
+      "name": "Export261129_MACO-LANG_collectif.xml",
+      "round": "J10",
+      "szCount": 19
+    },
+    {
+      "name": "Export261129_SRCG-UDSD_collectif.xml",
+      "round": "J10",
+      "szCount": 21
     }
   ]
 }
