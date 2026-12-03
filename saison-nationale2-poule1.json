@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "competition": "Nationale 2 - Poule 1",
-  "updatedAt": "2026-12-01T14:03:13.149381+00:00",
+  "updatedAt": "2026-12-03T16:02:31.073394+00:00",
   "files": [
     {
       "name": "Export261010_ASV-UDSD_collectif.xml",
@@ -356,6 +356,14 @@
       "fauteCount": 23
     },
     {
+      "name": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "round": "J9",
+      "szCount": 20,
+      "meleeCount": 13,
+      "fauteCount": 21
+    },
+    {
       "name": "Export261128_NAN-ASV_collectif.xml",
       "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
       "round": "J10",
@@ -378,6 +386,14 @@
       "szCount": 19,
       "meleeCount": 12,
       "fauteCount": 20
+    },
+    {
+      "name": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "round": "J10",
+      "szCount": 19,
+      "meleeCount": 15,
+      "fauteCount": 27
     },
     {
       "name": "Export261129_SRCG-UDSD_collectif.xml",
@@ -7302,6 +7318,186 @@
       "isPositive": true
     },
     {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 3,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
       "clubId": "stade-metropolitain",
       "clubName": "Stade Métropolitain",
       "round": "J10",
@@ -7767,6 +7963,177 @@
       "fileName": "Export261129_MACO-LANG_collectif.xml",
       "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
       "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 3,
+      "isPositive": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 3,
+      "isPositive": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "points": 7,
       "isPositive": true
     },
     {
@@ -12407,6 +12774,123 @@
       "isLost": false
     },
     {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
       "clubId": "stade-metropolitain",
       "clubName": "Stade Métropolitain",
       "round": "J10",
@@ -12800,6 +13284,141 @@
       "fileName": "Export261129_MACO-LANG_collectif.xml",
       "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
       "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "isWon": false,
       "isLost": false
     },
     {
@@ -21106,6 +21725,174 @@
       "motif": "HJ"
     },
     {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Talonne"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Non renseignée"
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Brutalité"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
       "clubId": "stade-nantais",
       "clubName": "Stade Nantais",
       "round": "J10",
@@ -21632,6 +22419,222 @@
       "fileName": "Export261129_MACO-LANG_collectif.xml",
       "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
       "motif": "HJ"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Talonne"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Côté"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Anti-jeu"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Escorte/repli"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Non renseignée"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Lâche pas"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Anti-jeu"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Maul"
     },
     {
       "clubId": "geneve",
@@ -31257,6 +32260,11 @@
       "szCount": 9
     },
     {
+      "name": "Export261122_RUM-SMRC_collectif.xml",
+      "round": "J9",
+      "szCount": 20
+    },
+    {
       "name": "Export261128_NAN-ASV_collectif.xml",
       "round": "J10",
       "szCount": 16
@@ -31268,6 +32276,11 @@
     },
     {
       "name": "Export261129_MACO-LANG_collectif.xml",
+      "round": "J10",
+      "szCount": 19
+    },
+    {
+      "name": "Export261129_SMRC-SAL_collectif.xml",
       "round": "J10",
       "szCount": 19
     },
