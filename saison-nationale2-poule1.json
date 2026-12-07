@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "competition": "Nationale 2 - Poule 1",
-  "updatedAt": "2026-12-03T16:02:31.073394+00:00",
+  "updatedAt": "2026-12-07T09:38:34.856959+00:00",
   "files": [
     {
       "name": "Export261010_ASV-UDSD_collectif.xml",
@@ -401,6 +401,22 @@
       "round": "J10",
       "szCount": 21,
       "meleeCount": 5,
+      "fauteCount": 24
+    },
+    {
+      "name": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "round": "J11",
+      "szCount": 18,
+      "meleeCount": 16,
+      "fauteCount": 23
+    },
+    {
+      "name": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "round": "J11",
+      "szCount": 25,
+      "meleeCount": 7,
       "fauteCount": 24
     }
   ],
@@ -8324,6 +8340,393 @@
       "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
       "points": 0,
       "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
     }
   ],
   "meleeEvents": [
@@ -13465,6 +13868,213 @@
       "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
       "isWon": false,
       "isLost": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
     }
   ],
   "fauteEvents": [
@@ -22826,6 +23436,382 @@
       "round": "J10",
       "fileName": "Export261129_SRCG-UDSD_collectif.xml",
       "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Escorte/repli"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Brutalité"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Non renseignée"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Escorte/repli"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Escorte/repli"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Brutalité"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Anti-jeu"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Brutalité"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Atk Sol"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Autre"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Anti-jeu"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Talonne"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Brutalité"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Brutalité"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Lâche pas"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
       "motif": "Garde"
     }
   ],
@@ -32288,6 +33274,16 @@
       "name": "Export261129_SRCG-UDSD_collectif.xml",
       "round": "J10",
       "szCount": 21
+    },
+    {
+      "name": "Export261205_UDSD-NAN_collectif.xml",
+      "round": "J11",
+      "szCount": 18
+    },
+    {
+      "name": "Export261206_LANG-SRCG_collectif.xml",
+      "round": "J11",
+      "szCount": 25
     }
   ]
 }
