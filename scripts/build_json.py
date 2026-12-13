@@ -61,7 +61,7 @@ def parse_round(val):
 
 def is_marked_point(pt):
     labels = pt["labels"]
-    q = norm(labels.get("Qualité", ""))
+    q = norm(labels.get("Qualité", "") or labels.get("Qualite", ""))
     fin = norm(labels.get("Fin d'action", ""))
     res = norm(labels.get("Résultat", "") or labels.get("Resultat", ""))
     all_text = norm(" ".join(labels.values()))
@@ -71,6 +71,24 @@ def is_marked_point(pt):
         or "marque" in res
         or "marque" in all_text
     )
+
+
+def merge_intervals_sec(intervals):
+    if not intervals:
+        return 0.0
+    pts = sorted((min(float(a), float(b)), max(float(a), float(b))) for a, b in intervals if max(float(a), float(b)) > min(float(a), float(b)))
+    if not pts:
+        return 0.0
+    total = 0.0
+    cur_s, cur_e = pts[0]
+    for s, e in pts[1:]:
+        if s <= cur_e:
+            cur_e = max(cur_e, e)
+        else:
+            total += (cur_e - cur_s)
+            cur_s, cur_e = s, e
+    total += (cur_e - cur_s)
+    return round(total, 1)
 
 
 def parse_xml_file(xml_path):
@@ -191,7 +209,7 @@ def parse_xml_file(xml_path):
                 used_pts.add(transfo_found["id"])
                 points += 2
 
-        is_cpp_3pts = "cpp 3" in nc6 or "cpp 3" in nc6 or "cpp + 3" in nc6 or nc6 == "cpp 3pts"
+        is_cpp_3pts = "cpp 3" in nc6 or "cpp + 3" in nc6 or nc6 == "cpp 3pts"
         pen_point_found = None
         for pt in pts_instances:
             if pt["id"] in used_pts:
@@ -224,9 +242,29 @@ def parse_xml_file(xml_path):
 
     melee_events = []
     faute_events = []
+    seq_by_per_club = {}
+    all_seq_by_per = {}
+    marques_events = []
+    seen_pts_keys = set()
+
     for p in parsed:
         ev = norm(p["labels"].get("Evenement", ""))
         nc = norm(p["code"])
+
+        is_seq = (
+            nc == "sequence"
+            or nc.startswith("sequence ")
+            or ev == "sequence"
+            or ev == "sequence de jeu"
+            or nc.endswith(" sequence de jeu")
+        )
+        if is_seq:
+            club_seq = resolve_club(p["labels"].get("Equipe") or p["code"].split(" - ")[0])
+            per_key = str(p["per"] or "1")
+            key = f"{per_key}||{club_seq['id']}"
+            seq_by_per_club.setdefault(key, []).append((p["start"], p["end"]))
+            all_seq_by_per.setdefault(per_key, []).append((p["start"], p["end"]))
+
         if ev == "melee" or "melee" in nc:
             club = resolve_club(p["labels"].get("Equipe") or p["code"].split(" - ")[0])
             c1 = (p["labels"].get("Critère 1", "") or "").strip()
@@ -255,6 +293,43 @@ def parse_xml_file(xml_path):
                     "motif": c4_raw if c4_raw else "Non renseignée",
                 }
             )
+        if ev == "points":
+            qual_raw = (p["labels"].get("Qualité") or p["labels"].get("Qualite") or "").strip()
+            if norm(qual_raw) == "positif":
+                club_pt = resolve_club(p["labels"].get("Equipe") or p["code"].split(" - ")[0])
+                c1_raw = (p["labels"].get("Critère 1") or p["labels"].get("Critere 1") or "").strip()
+                c3_raw = (p["labels"].get("Critère 3") or p["labels"].get("Critere 3") or "").strip()
+                mark_type = c3_raw if c3_raw else "Pénalité/Drop hors 22M"
+                dedup_key = (
+                    str(p["per"] or "1"),
+                    round(p["start"] * 100),
+                    round(p["end"] * 100),
+                    club_pt["id"],
+                    norm(c1_raw),
+                    norm(mark_type),
+                )
+                if dedup_key not in seen_pts_keys:
+                    seen_pts_keys.add(dedup_key)
+                    marques_events.append(
+                        {
+                            "clubId": club_pt["id"],
+                            "clubName": club_pt["name"],
+                            "round": round_name,
+                            "fileName": file_name,
+                            "matchLabel": match_label,
+                            "critere1": c1_raw or "Non précisé",
+                            "critere3Raw": c3_raw,
+                            "markType": mark_type,
+                            "isHors22M": not bool(c3_raw),
+                        }
+                    )
+
+    eff_by_club = {}
+    for key, ivs in seq_by_per_club.items():
+        _, club_id = key.split("||", 1)
+        eff_by_club[club_id] = round(eff_by_club.get(club_id, 0.0) + merge_intervals_sec(ivs), 1)
+
+    eff_total = round(sum(merge_intervals_sec(ivs) for ivs in all_seq_by_per.values()), 1)
 
     file_meta = {
         "name": file_name,
@@ -263,8 +338,11 @@ def parse_xml_file(xml_path):
         "szCount": len(sz_events),
         "meleeCount": len(melee_events),
         "fauteCount": len(faute_events),
+        "marquesCount": len(marques_events),
+        "effectiveSeconds": eff_total,
+        "effectiveSecondsByClub": eff_by_club,
     }
-    return file_meta, sz_events, melee_events, faute_events
+    return file_meta, sz_events, melee_events, faute_events, marques_events
 
 
 def load_existing_json(path):
@@ -280,6 +358,7 @@ def load_existing_json(path):
         "szEvents": [],
         "meleeEvents": [],
         "fauteEvents": [],
+        "marquesEvents": [],
         "toucheRows": [],
     }
 
@@ -293,29 +372,38 @@ def main():
     existing_sz = [e for e in db.get("szEvents", []) if isinstance(e, dict)]
     existing_melee = [e for e in db.get("meleeEvents", []) if isinstance(e, dict)]
     existing_fautes = [e for e in db.get("fauteEvents", []) if isinstance(e, dict)]
+    existing_marques = [e for e in db.get("marquesEvents", []) if isinstance(e, dict)]
 
     xml_names = {os.path.basename(xf) for xf in xml_files}
 
-    # Conserver les matchs déjà présents dans le JSON initial qui ne sont pas redéposés dans xml-matchs/
     kept_files = [f for f in existing_files if f.get("name") not in xml_names]
     kept_sz = [e for e in existing_sz if e.get("fileName") not in xml_names]
     kept_melee = [e for e in existing_melee if e.get("fileName") not in xml_names]
     kept_fautes = [e for e in existing_fautes if e.get("fileName") not in xml_names]
+    kept_marques = [e for e in existing_marques if e.get("fileName") not in xml_names]
 
     new_files = []
     new_sz = []
     new_melee = []
     new_fautes = []
+    new_marques = []
     indexed_summary = []
 
     for xf in xml_files:
         try:
-            f_meta, s_ev, m_ev, fr_ev = parse_xml_file(xf)
+            f_meta, s_ev, m_ev, fr_ev, mq_ev = parse_xml_file(xf)
             new_files.append(f_meta)
             new_sz.extend(s_ev)
             new_melee.extend(m_ev)
             new_fautes.extend(fr_ev)
-            indexed_summary.append({"name": f_meta["name"], "round": f_meta["round"], "szCount": f_meta["szCount"]})
+            new_marques.extend(mq_ev)
+            indexed_summary.append({
+                "name": f_meta["name"],
+                "round": f_meta["round"],
+                "szCount": f_meta["szCount"],
+                "marquesCount": f_meta["marquesCount"],
+                "effectiveSeconds": f_meta["effectiveSeconds"],
+            })
         except Exception as exc:
             indexed_summary.append({"name": os.path.basename(xf), "error": str(exc)})
 
@@ -324,6 +412,7 @@ def main():
     db["szEvents"] = kept_sz + new_sz
     db["meleeEvents"] = kept_melee + new_melee
     db["fauteEvents"] = kept_fautes + new_fautes
+    db["marquesEvents"] = kept_marques + new_marques
     db["xmlFilesIndexed"] = indexed_summary
 
     with open(output_path, "w", encoding="utf-8") as f:
