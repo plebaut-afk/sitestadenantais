@@ -310,6 +310,17 @@ def parse_xml_file(xml_path):
                 )
                 if dedup_key not in seen_pts_keys:
                     seen_pts_keys.add(dedup_key)
+                    nc1_pt = norm(c1_raw)
+                    nmark_pt = norm(mark_type)
+                    if "essai de penalite" in nc1_pt or "essai de penalite" in nmark_pt:
+                        pts_val = 7
+                    elif "essai" in nc1_pt:
+                        pts_val = 5
+                    elif "transfo" in nc1_pt or "transfo" in nmark_pt:
+                        pts_val = 2
+                    else:
+                        pts_val = 3
+
                     marques_events.append(
                         {
                             "clubId": club_pt["id"],
@@ -320,6 +331,7 @@ def parse_xml_file(xml_path):
                             "critere1": c1_raw or "Non précisé",
                             "critere3Raw": c3_raw,
                             "markType": mark_type,
+                            "points": pts_val,
                             "isHors22M": not bool(c3_raw),
                         }
                     )
