@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "competition": "Nationale 2 - Poule 1",
-  "updatedAt": "2026-12-07T09:38:34.856959+00:00",
+  "updatedAt": "2026-12-13T13:51:40.004873+00:00",
   "files": [
     {
       "name": "Export261010_ASV-UDSD_collectif.xml",
@@ -305,7 +305,13 @@
       "round": "J5",
       "szCount": 14,
       "meleeCount": 10,
-      "fauteCount": 25
+      "fauteCount": 25,
+      "marquesCount": 15,
+      "effectiveSeconds": 2183.2,
+      "effectiveSecondsByClub": {
+        "floirac": 1192.6,
+        "rumilly": 990.7
+      }
     },
     {
       "name": "Export261011_SMRC-SRCG_collectif.xml",
@@ -313,7 +319,13 @@
       "round": "J5",
       "szCount": 16,
       "meleeCount": 10,
-      "fauteCount": 25
+      "fauteCount": 25,
+      "marquesCount": 19,
+      "effectiveSeconds": 2019.1,
+      "effectiveSecondsByClub": {
+        "saint-medard": 923.4,
+        "geneve": 1104.5
+      }
     },
     {
       "name": "Export261018_CMF-SAL_collectif.xml",
@@ -321,7 +333,13 @@
       "round": "J6",
       "szCount": 14,
       "meleeCount": 12,
-      "fauteCount": 24
+      "fauteCount": 24,
+      "marquesCount": 12,
+      "effectiveSeconds": 1816.1,
+      "effectiveSecondsByClub": {
+        "floirac": 1115.5,
+        "salles": 700.6
+      }
     },
     {
       "name": "Export261018_SRCG-MAR_collectif.xml",
@@ -329,7 +347,13 @@
       "round": "J6",
       "szCount": 10,
       "meleeCount": 10,
-      "fauteCount": 26
+      "fauteCount": 26,
+      "marquesCount": 15,
+      "effectiveSeconds": 1813.6,
+      "effectiveSecondsByClub": {
+        "marmande": 1090.3,
+        "geneve": 723.2
+      }
     },
     {
       "name": "Export261101_ASV-CMF_collectif.xml",
@@ -337,7 +361,13 @@
       "round": "J7",
       "szCount": 15,
       "meleeCount": 13,
-      "fauteCount": 25
+      "fauteCount": 25,
+      "marquesCount": 13,
+      "effectiveSeconds": 2131.5,
+      "effectiveSecondsByClub": {
+        "stade-metropolitain": 1169.0,
+        "floirac": 974.8
+      }
     },
     {
       "name": "Export261101_RUM-SRCG_collectif.xml",
@@ -345,7 +375,13 @@
       "round": "J7",
       "szCount": 16,
       "meleeCount": 14,
-      "fauteCount": 23
+      "fauteCount": 23,
+      "marquesCount": 9,
+      "effectiveSeconds": 1879.8,
+      "effectiveSecondsByClub": {
+        "rumilly": 717.3,
+        "geneve": 1162.5
+      }
     },
     {
       "name": "Export261107_SRCG-SAL_collectif.xml",
@@ -353,7 +389,13 @@
       "round": "J8",
       "szCount": 9,
       "meleeCount": 7,
-      "fauteCount": 23
+      "fauteCount": 23,
+      "marquesCount": 16,
+      "effectiveSeconds": 2030.2,
+      "effectiveSecondsByClub": {
+        "salles": 1087.9,
+        "geneve": 942.3
+      }
     },
     {
       "name": "Export261122_RUM-SMRC_collectif.xml",
@@ -361,7 +403,13 @@
       "round": "J9",
       "szCount": 20,
       "meleeCount": 13,
-      "fauteCount": 21
+      "fauteCount": 21,
+      "marquesCount": 11,
+      "effectiveSeconds": 2235.1,
+      "effectiveSecondsByClub": {
+        "saint-medard": 1033.8,
+        "rumilly": 1201.3
+      }
     },
     {
       "name": "Export261128_NAN-ASV_collectif.xml",
@@ -369,7 +417,13 @@
       "round": "J10",
       "szCount": 16,
       "meleeCount": 22,
-      "fauteCount": 13
+      "fauteCount": 13,
+      "marquesCount": 9,
+      "effectiveSeconds": 2144.3,
+      "effectiveSecondsByClub": {
+        "stade-metropolitain": 1299.3,
+        "stade-nantais": 849.3
+      }
     },
     {
       "name": "Export261129_ANNO-CMF_collectif.xml",
@@ -377,7 +431,13 @@
       "round": "J10",
       "szCount": 17,
       "meleeCount": 10,
-      "fauteCount": 33
+      "fauteCount": 33,
+      "marquesCount": 10,
+      "effectiveSeconds": 1771.3,
+      "effectiveSecondsByClub": {
+        "floirac": 971.6,
+        "annonay": 799.7
+      }
     },
     {
       "name": "Export261129_MACO-LANG_collectif.xml",
@@ -385,7 +445,13 @@
       "round": "J10",
       "szCount": 19,
       "meleeCount": 12,
-      "fauteCount": 20
+      "fauteCount": 20,
+      "marquesCount": 16,
+      "effectiveSeconds": 1838.4,
+      "effectiveSecondsByClub": {
+        "macon": 1153.3,
+        "langon": 685.2
+      }
     },
     {
       "name": "Export261129_SMRC-SAL_collectif.xml",
@@ -393,7 +459,13 @@
       "round": "J10",
       "szCount": 19,
       "meleeCount": 15,
-      "fauteCount": 27
+      "fauteCount": 27,
+      "marquesCount": 11,
+      "effectiveSeconds": 1995.0,
+      "effectiveSecondsByClub": {
+        "salles": 1065.1,
+        "saint-medard": 933.4
+      }
     },
     {
       "name": "Export261129_SRCG-UDSD_collectif.xml",
@@ -401,7 +473,13 @@
       "round": "J10",
       "szCount": 21,
       "meleeCount": 5,
-      "fauteCount": 24
+      "fauteCount": 24,
+      "marquesCount": 16,
+      "effectiveSeconds": 1900.4,
+      "effectiveSecondsByClub": {
+        "geneve": 1012.5,
+        "drancy": 887.9
+      }
     },
     {
       "name": "Export261205_UDSD-NAN_collectif.xml",
@@ -409,7 +487,13 @@
       "round": "J11",
       "szCount": 18,
       "meleeCount": 16,
-      "fauteCount": 23
+      "fauteCount": 23,
+      "marquesCount": 18,
+      "effectiveSeconds": 1910.8,
+      "effectiveSecondsByClub": {
+        "stade-nantais": 791.0,
+        "drancy": 1119.8
+      }
     },
     {
       "name": "Export261206_LANG-SRCG_collectif.xml",
@@ -417,7 +501,27 @@
       "round": "J11",
       "szCount": 25,
       "meleeCount": 7,
-      "fauteCount": 24
+      "fauteCount": 24,
+      "marquesCount": 16,
+      "effectiveSeconds": 2100.0,
+      "effectiveSecondsByClub": {
+        "geneve": 1037.0,
+        "langon": 1067.9
+      }
+    },
+    {
+      "name": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "round": "J12",
+      "szCount": 23,
+      "meleeCount": 9,
+      "fauteCount": 33,
+      "marquesCount": 16,
+      "effectiveSeconds": 1913.3,
+      "effectiveSecondsByClub": {
+        "langon": 1061.0,
+        "stade-nantais": 854.3
+      }
     }
   ],
   "szEvents": [
@@ -8727,6 +8831,213 @@
       "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
       "points": 0,
       "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 5,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 0,
+      "isPositive": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "points": 7,
+      "isPositive": true
     }
   ],
   "meleeEvents": [
@@ -14075,6 +14386,87 @@
       "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
       "isWon": true,
       "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "isWon": true,
+      "isLost": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "isWon": false,
+      "isLost": true
     }
   ],
   "fauteEvents": [
@@ -23813,6 +24205,270 @@
       "fileName": "Export261206_LANG-SRCG_collectif.xml",
       "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
       "motif": "Garde"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Plaquage"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Lâche pas"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Brutalité"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Escorte/repli"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Garde"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Plonge"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "HJ"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Mêlée"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Sort pas"
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "motif": "Maul"
     }
   ],
   "toucheRows": [
@@ -33213,77 +33869,2780 @@
     {
       "name": "Export261011_RUM-CMF_collectif.xml",
       "round": "J5",
-      "szCount": 14
+      "szCount": 14,
+      "marquesCount": 15,
+      "effectiveSeconds": 2183.2
     },
     {
       "name": "Export261011_SMRC-SRCG_collectif.xml",
       "round": "J5",
-      "szCount": 16
+      "szCount": 16,
+      "marquesCount": 19,
+      "effectiveSeconds": 2019.1
     },
     {
       "name": "Export261018_CMF-SAL_collectif.xml",
       "round": "J6",
-      "szCount": 14
+      "szCount": 14,
+      "marquesCount": 12,
+      "effectiveSeconds": 1816.1
     },
     {
       "name": "Export261018_SRCG-MAR_collectif.xml",
       "round": "J6",
-      "szCount": 10
+      "szCount": 10,
+      "marquesCount": 15,
+      "effectiveSeconds": 1813.6
     },
     {
       "name": "Export261101_ASV-CMF_collectif.xml",
       "round": "J7",
-      "szCount": 15
+      "szCount": 15,
+      "marquesCount": 13,
+      "effectiveSeconds": 2131.5
     },
     {
       "name": "Export261101_RUM-SRCG_collectif.xml",
       "round": "J7",
-      "szCount": 16
+      "szCount": 16,
+      "marquesCount": 9,
+      "effectiveSeconds": 1879.8
     },
     {
       "name": "Export261107_SRCG-SAL_collectif.xml",
       "round": "J8",
-      "szCount": 9
+      "szCount": 9,
+      "marquesCount": 16,
+      "effectiveSeconds": 2030.2
     },
     {
       "name": "Export261122_RUM-SMRC_collectif.xml",
       "round": "J9",
-      "szCount": 20
+      "szCount": 20,
+      "marquesCount": 11,
+      "effectiveSeconds": 2235.1
     },
     {
       "name": "Export261128_NAN-ASV_collectif.xml",
       "round": "J10",
-      "szCount": 16
+      "szCount": 16,
+      "marquesCount": 9,
+      "effectiveSeconds": 2144.3
     },
     {
       "name": "Export261129_ANNO-CMF_collectif.xml",
       "round": "J10",
-      "szCount": 17
+      "szCount": 17,
+      "marquesCount": 10,
+      "effectiveSeconds": 1771.3
     },
     {
       "name": "Export261129_MACO-LANG_collectif.xml",
       "round": "J10",
-      "szCount": 19
+      "szCount": 19,
+      "marquesCount": 16,
+      "effectiveSeconds": 1838.4
     },
     {
       "name": "Export261129_SMRC-SAL_collectif.xml",
       "round": "J10",
-      "szCount": 19
+      "szCount": 19,
+      "marquesCount": 11,
+      "effectiveSeconds": 1995.0
     },
     {
       "name": "Export261129_SRCG-UDSD_collectif.xml",
       "round": "J10",
-      "szCount": 21
+      "szCount": 21,
+      "marquesCount": 16,
+      "effectiveSeconds": 1900.4
     },
     {
       "name": "Export261205_UDSD-NAN_collectif.xml",
       "round": "J11",
-      "szCount": 18
+      "szCount": 18,
+      "marquesCount": 18,
+      "effectiveSeconds": 1910.8
     },
     {
       "name": "Export261206_LANG-SRCG_collectif.xml",
       "round": "J11",
-      "szCount": 25
+      "szCount": 25,
+      "marquesCount": 16,
+      "effectiveSeconds": 2100.0
+    },
+    {
+      "name": "Export261212_LANG-NAN_collectif.xml",
+      "round": "J12",
+      "szCount": 23,
+      "marquesCount": 16,
+      "effectiveSeconds": 1913.3
+    }
+  ],
+  "marquesEvents": [
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap mêlée",
+      "markType": "Animation ap mêlée",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "Animation ap mêlée",
+      "markType": "Animation ap mêlée",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J5",
+      "fileName": "Export261011_RUM-CMF_collectif.xml",
+      "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "pénalité",
+      "markType": "pénalité",
+      "points": 3,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap mêlée",
+      "markType": "Animation ap mêlée",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap touche (1-2 tps)",
+      "markType": "Animation ap touche (1-2 tps)",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J5",
+      "fileName": "Export261011_SMRC-SRCG_collectif.xml",
+      "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "CPP à la main",
+      "markType": "CPP à la main",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 5,
+      "isHors22M": true
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "pénalité",
+      "markType": "pénalité",
+      "points": 3,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J6",
+      "fileName": "Export261018_CMF-SAL_collectif.xml",
+      "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 2,
+      "isHors22M": true
+    },
+    {
+      "clubId": "marmande",
+      "clubName": "Marmande",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "marmande",
+      "clubName": "Marmande",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "marmande",
+      "clubName": "Marmande",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "pénalité",
+      "markType": "pénalité",
+      "points": 3,
+      "isHors22M": false
+    },
+    {
+      "clubId": "marmande",
+      "clubName": "Marmande",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap mêlée",
+      "markType": "Animation ap mêlée",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J6",
+      "fileName": "Export261018_SRCG-MAR_collectif.xml",
+      "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 2,
+      "isHors22M": true
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-metropolitain",
+      "clubName": "Stade Métropolitain",
+      "round": "J7",
+      "fileName": "Export261101_ASV-CMF_collectif.xml",
+      "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J7",
+      "fileName": "Export261101_RUM-SRCG_collectif.xml",
+      "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J7",
+      "fileName": "Export261101_RUM-SRCG_collectif.xml",
+      "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J7",
+      "fileName": "Export261101_RUM-SRCG_collectif.xml",
+      "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J7",
+      "fileName": "Export261101_RUM-SRCG_collectif.xml",
+      "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J7",
+      "fileName": "Export261101_RUM-SRCG_collectif.xml",
+      "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J7",
+      "fileName": "Export261101_RUM-SRCG_collectif.xml",
+      "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J7",
+      "fileName": "Export261101_RUM-SRCG_collectif.xml",
+      "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap touche (1-2 tps)",
+      "markType": "Animation ap touche (1-2 tps)",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J7",
+      "fileName": "Export261101_RUM-SRCG_collectif.xml",
+      "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J7",
+      "fileName": "Export261101_RUM-SRCG_collectif.xml",
+      "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J8",
+      "fileName": "Export261107_SRCG-SAL_collectif.xml",
+      "matchLabel": "Genève 26 VS 26 Salles - 07/11/2026 - 8 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "pénalité",
+      "markType": "pénalité",
+      "points": 3,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "CPP à la main",
+      "markType": "CPP à la main",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "CPP à la main",
+      "markType": "CPP à la main",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "rumilly",
+      "clubName": "Rumilly",
+      "round": "J9",
+      "fileName": "Export261122_RUM-SMRC_collectif.xml",
+      "matchLabel": "Rumilly 25 VS 15 Saint-Médard - 22/11/2026 - 9 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap mêlée",
+      "markType": "Animation ap mêlée",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 2,
+      "isHors22M": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap touche (1-2 tps)",
+      "markType": "Animation ap touche (1-2 tps)",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J10",
+      "fileName": "Export261128_NAN-ASV_collectif.xml",
+      "matchLabel": "Nantes 33 VS 0 Stade Métropolitain - 28/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "annonay",
+      "clubName": "Annonay",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "CPP à la main",
+      "markType": "CPP à la main",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "annonay",
+      "clubName": "Annonay",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "annonay",
+      "clubName": "Annonay",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "pénalité",
+      "markType": "pénalité",
+      "points": 3,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "annonay",
+      "clubName": "Annonay",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "floirac",
+      "clubName": "Floirac",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "annonay",
+      "clubName": "Annonay",
+      "round": "J10",
+      "fileName": "Export261129_ANNO-CMF_collectif.xml",
+      "matchLabel": "Annonay 19 VS 18 Floirac - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "JAP",
+      "markType": "JAP",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "macon",
+      "clubName": "Mâcon",
+      "round": "J10",
+      "fileName": "Export261129_MACO-LANG_collectif.xml",
+      "matchLabel": "Mâcon 12 VS 47 Langon - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "pénalité",
+      "markType": "pénalité",
+      "points": 3,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "CPP à la main",
+      "markType": "CPP à la main",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai de pénalité",
+      "critere3Raw": "Autre",
+      "markType": "Autre",
+      "points": 7,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "saint-medard",
+      "clubName": "Saint-Médard",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "pénalité",
+      "markType": "pénalité",
+      "points": 3,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap touche (1-2 tps)",
+      "markType": "Animation ap touche (1-2 tps)",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "salles",
+      "clubName": "Salles",
+      "round": "J10",
+      "fileName": "Export261129_SMRC-SAL_collectif.xml",
+      "matchLabel": "Saint-Médard 17 VS 23 Salles - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap mêlée",
+      "markType": "Animation ap mêlée",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J10",
+      "fileName": "Export261129_SRCG-UDSD_collectif.xml",
+      "matchLabel": "Genève 28 VS 27 Drancy Saint-Denis - 29/11/2026 - 10 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "JAP",
+      "markType": "JAP",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 2,
+      "isHors22M": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap touche (1-2 tps)",
+      "markType": "Animation ap touche (1-2 tps)",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "drancy",
+      "clubName": "Drancy",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Animation ap mêlée",
+      "markType": "Animation ap mêlée",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 2,
+      "isHors22M": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J11",
+      "fileName": "Export261205_UDSD-NAN_collectif.xml",
+      "matchLabel": "Drancy Saint-Denis 25 VS 35 Nantes - 05/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 2,
+      "isHors22M": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "JAP",
+      "markType": "JAP",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 2,
+      "isHors22M": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ballon récup",
+      "markType": "Ballon récup",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Seq longue score zone",
+      "markType": "Seq longue score zone",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "geneve",
+      "clubName": "Genève",
+      "round": "J11",
+      "fileName": "Export261206_LANG-SRCG_collectif.xml",
+      "matchLabel": "Langon 31 VS 29 Genève - 06/12/2026 - 11 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Pénalité",
+      "critere3Raw": "",
+      "markType": "Pénalité/Drop hors 22M",
+      "points": 3,
+      "isHors22M": true
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Ap franchissement",
+      "markType": "Ap franchissement",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "stade-nantais",
+      "clubName": "Stade Nantais",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Essai",
+      "critere3Raw": "Tank",
+      "markType": "Tank",
+      "points": 5,
+      "isHors22M": false
+    },
+    {
+      "clubId": "langon",
+      "clubName": "Langon",
+      "round": "J12",
+      "fileName": "Export261212_LANG-NAN_collectif.xml",
+      "matchLabel": "Langon 26 VS 31 Nantes - 12/12/2026 - 12 ème journée Nationale 2",
+      "critere1": "Transformation",
+      "critere3Raw": "transformation",
+      "markType": "transformation",
+      "points": 2,
+      "isHors22M": false
     }
   ]
 }
