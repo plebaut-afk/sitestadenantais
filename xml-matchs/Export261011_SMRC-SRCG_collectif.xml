@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <file>
-  <TechSport>Match : Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2  - Export fait le 01/12/2026</TechSport>
+  <TechSport>Match : Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2  - Export fait le 12/10/2026</TechSport>
   <ALL_INSTANCES>
     <instance>
       <ID>1</ID>
@@ -551,18 +551,6 @@
       <label>
         <group>Equipe</group>
         <text>Genève</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Ruck</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Sort pas</text>
       </label>
       <label>
         <group>Fin d'action</group>
@@ -4266,18 +4254,6 @@
         <text>Genève</text>
       </label>
       <label>
-        <group>Evenement d'origine</group>
-        <text>Ruck</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>HJ</text>
-      </label>
-      <label>
         <group>Fin d'action</group>
         <text>CPP Concédé</text>
       </label>
@@ -5847,18 +5823,6 @@
       <label>
         <group>Equipe</group>
         <text>Genève</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Plaquage</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Anti-jeu</text>
       </label>
       <label>
         <group>Fin d'action</group>
@@ -8304,18 +8268,6 @@
         <text>Genève</text>
       </label>
       <label>
-        <group>Evenement d'origine</group>
-        <text>Ruck</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Sort pas</text>
-      </label>
-      <label>
         <group>Fin d'action</group>
         <text>CPP Concédé</text>
       </label>
@@ -8483,18 +8435,6 @@
       <label>
         <group>Equipe</group>
         <text>Genève</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Ruck</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Sort pas</text>
       </label>
       <label>
         <group>Fin d'action</group>
@@ -8780,18 +8720,6 @@
       <label>
         <group>Equipe</group>
         <text>Genève</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Défi</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Brutalité</text>
       </label>
       <label>
         <group>Fin d'action</group>
@@ -10075,18 +10003,6 @@
       <label>
         <group>Equipe</group>
         <text>Genève</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Rapide</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>HJ</text>
       </label>
       <label>
         <group>Fin d'action</group>
@@ -11712,18 +11628,6 @@
       <label>
         <group>Evenement</group>
         <text>Faute règlement</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Ruck</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Sort pas</text>
       </label>
       <label>
         <group>Fin d'action</group>
@@ -14732,18 +14636,6 @@
         <text>Faute règlement</text>
       </label>
       <label>
-        <group>Evenement d'origine</group>
-        <text>Ruck</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>HJ</text>
-      </label>
-      <label>
         <group>Fin d'action</group>
         <text>CPP Concédé</text>
       </label>
@@ -16028,18 +15920,6 @@
       <label>
         <group>Evenement</group>
         <text>Faute règlement</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Plaquage</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Anti-jeu</text>
       </label>
       <label>
         <group>Fin d'action</group>
@@ -18020,18 +17900,6 @@
         <text>Faute règlement</text>
       </label>
       <label>
-        <group>Evenement d'origine</group>
-        <text>Ruck</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Sort pas</text>
-      </label>
-      <label>
         <group>Fin d'action</group>
         <text>CPP Concédé</text>
       </label>
@@ -18164,18 +18032,6 @@
       <label>
         <group>Evenement</group>
         <text>Faute règlement</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Ruck</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Sort pas</text>
       </label>
       <label>
         <group>Fin d'action</group>
@@ -18406,18 +18262,6 @@
       <label>
         <group>Evenement</group>
         <text>Faute règlement</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Défi</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>Brutalité</text>
       </label>
       <label>
         <group>Fin d'action</group>
@@ -19456,18 +19300,6 @@
       <label>
         <group>Evenement</group>
         <text>Faute règlement</text>
-      </label>
-      <label>
-        <group>Evenement d'origine</group>
-        <text>Rapide</text>
-      </label>
-      <label>
-        <group>Critère 3</group>
-        <text>En défense</text>
-      </label>
-      <label>
-        <group>Critère 4</group>
-        <text>HJ</text>
       </label>
       <label>
         <group>Fin d'action</group>
