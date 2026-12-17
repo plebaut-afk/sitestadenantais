@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "competition": "Nationale 2 - Poule 1",
-  "updatedAt": "2026-12-14T13:07:50.149885+00:00",
+  "updatedAt": "2026-12-17T09:48:15.293593+00:00",
   "files": [
     {
       "name": "Export260905_NAN-LANG_collectif.xml",
@@ -18778,7 +18778,7 @@
       "round": "J5",
       "fileName": "Export261011_RUM-CMF_collectif.xml",
       "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Sort pas"
     },
     {
       "clubId": "floirac",
@@ -18810,7 +18810,7 @@
       "round": "J5",
       "fileName": "Export261011_RUM-CMF_collectif.xml",
       "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "floirac",
@@ -18858,7 +18858,7 @@
       "round": "J5",
       "fileName": "Export261011_RUM-CMF_collectif.xml",
       "matchLabel": "Rumilly 29 VS 23 Floirac - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Maul"
     },
     {
       "clubId": "floirac",
@@ -19130,7 +19130,7 @@
       "round": "J5",
       "fileName": "Export261011_SMRC-SRCG_collectif.xml",
       "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Sort pas"
     },
     {
       "clubId": "saint-medard",
@@ -19194,7 +19194,7 @@
       "round": "J5",
       "fileName": "Export261011_SMRC-SRCG_collectif.xml",
       "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "saint-medard",
@@ -19226,7 +19226,7 @@
       "round": "J5",
       "fileName": "Export261011_SMRC-SRCG_collectif.xml",
       "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Anti-jeu"
     },
     {
       "clubId": "saint-medard",
@@ -19266,7 +19266,7 @@
       "round": "J5",
       "fileName": "Export261011_SMRC-SRCG_collectif.xml",
       "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Sort pas"
     },
     {
       "clubId": "geneve",
@@ -19274,7 +19274,7 @@
       "round": "J5",
       "fileName": "Export261011_SMRC-SRCG_collectif.xml",
       "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Sort pas"
     },
     {
       "clubId": "geneve",
@@ -19282,7 +19282,7 @@
       "round": "J5",
       "fileName": "Export261011_SMRC-SRCG_collectif.xml",
       "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Brutalité"
     },
     {
       "clubId": "geneve",
@@ -19290,7 +19290,7 @@
       "round": "J5",
       "fileName": "Export261011_SMRC-SRCG_collectif.xml",
       "matchLabel": "Saint-Médard 35 VS 34 Genève - 11/10/2026 - 5 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "geneve",
@@ -19578,7 +19578,7 @@
       "round": "J6",
       "fileName": "Export261018_CMF-SAL_collectif.xml",
       "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Maul"
     },
     {
       "clubId": "salles",
@@ -19586,7 +19586,7 @@
       "round": "J6",
       "fileName": "Export261018_CMF-SAL_collectif.xml",
       "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "floirac",
@@ -19610,7 +19610,7 @@
       "round": "J6",
       "fileName": "Export261018_CMF-SAL_collectif.xml",
       "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Mêlée"
     },
     {
       "clubId": "salles",
@@ -19626,7 +19626,7 @@
       "round": "J6",
       "fileName": "Export261018_CMF-SAL_collectif.xml",
       "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Brutalité"
     },
     {
       "clubId": "salles",
@@ -19666,7 +19666,7 @@
       "round": "J6",
       "fileName": "Export261018_CMF-SAL_collectif.xml",
       "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Plonge"
     },
     {
       "clubId": "salles",
@@ -19682,7 +19682,7 @@
       "round": "J6",
       "fileName": "Export261018_CMF-SAL_collectif.xml",
       "matchLabel": "Floirac 32 VS 12 Salles - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Garde"
     },
     {
       "clubId": "stade-metropolitain",
@@ -20002,7 +20002,7 @@
       "round": "J6",
       "fileName": "Export261018_SRCG-MAR_collectif.xml",
       "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Atk Sol"
     },
     {
       "clubId": "marmande",
@@ -20042,7 +20042,7 @@
       "round": "J6",
       "fileName": "Export261018_SRCG-MAR_collectif.xml",
       "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Plaquage"
     },
     {
       "clubId": "geneve",
@@ -20074,7 +20074,7 @@
       "round": "J6",
       "fileName": "Export261018_SRCG-MAR_collectif.xml",
       "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Plonge"
     },
     {
       "clubId": "marmande",
@@ -20098,7 +20098,7 @@
       "round": "J6",
       "fileName": "Export261018_SRCG-MAR_collectif.xml",
       "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "marmande",
@@ -20130,7 +20130,7 @@
       "round": "J6",
       "fileName": "Export261018_SRCG-MAR_collectif.xml",
       "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "geneve",
@@ -20138,7 +20138,7 @@
       "round": "J6",
       "fileName": "Export261018_SRCG-MAR_collectif.xml",
       "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Escorte/repli"
     },
     {
       "clubId": "geneve",
@@ -20146,7 +20146,7 @@
       "round": "J6",
       "fileName": "Export261018_SRCG-MAR_collectif.xml",
       "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Sort pas"
     },
     {
       "clubId": "marmande",
@@ -20162,7 +20162,7 @@
       "round": "J6",
       "fileName": "Export261018_SRCG-MAR_collectif.xml",
       "matchLabel": "Genève 36 VS 12 Marmande - 18/10/2026 - 6 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Touche"
     },
     {
       "clubId": "marmande",
@@ -20354,7 +20354,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Garde"
     },
     {
       "clubId": "floirac",
@@ -20362,7 +20362,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "stade-metropolitain",
@@ -20410,7 +20410,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Escorte/repli"
     },
     {
       "clubId": "floirac",
@@ -20418,7 +20418,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Brutalité"
     },
     {
       "clubId": "floirac",
@@ -20426,7 +20426,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Brutalité"
     },
     {
       "clubId": "stade-metropolitain",
@@ -20450,7 +20450,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Plaquage"
     },
     {
       "clubId": "floirac",
@@ -20458,7 +20458,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Lâche pas"
     },
     {
       "clubId": "floirac",
@@ -20466,7 +20466,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "floirac",
@@ -20474,7 +20474,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Sort pas"
     },
     {
       "clubId": "stade-metropolitain",
@@ -20490,7 +20490,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Plonge"
     },
     {
       "clubId": "stade-metropolitain",
@@ -20506,7 +20506,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "floirac",
@@ -20514,7 +20514,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Maul"
     },
     {
       "clubId": "stade-metropolitain",
@@ -20530,7 +20530,7 @@
       "round": "J7",
       "fileName": "Export261101_ASV-CMF_collectif.xml",
       "matchLabel": "Stade Métropolitain 26 VS 17 Floirac - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Garde"
     },
     {
       "clubId": "stade-metropolitain",
@@ -20546,7 +20546,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Anti-jeu"
     },
     {
       "clubId": "geneve",
@@ -20554,7 +20554,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Sort pas"
     },
     {
       "clubId": "geneve",
@@ -20562,7 +20562,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "geneve",
@@ -20570,7 +20570,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Garde"
     },
     {
       "clubId": "rumilly",
@@ -20586,7 +20586,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Mêlée"
     },
     {
       "clubId": "geneve",
@@ -20594,7 +20594,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "HJ"
     },
     {
       "clubId": "geneve",
@@ -20602,7 +20602,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Maul"
     },
     {
       "clubId": "geneve",
@@ -20610,7 +20610,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Mêlée"
     },
     {
       "clubId": "rumilly",
@@ -20626,7 +20626,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Brutalité"
     },
     {
       "clubId": "rumilly",
@@ -20642,7 +20642,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Garde"
     },
     {
       "clubId": "rumilly",
@@ -20658,7 +20658,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Escorte/repli"
     },
     {
       "clubId": "geneve",
@@ -20666,7 +20666,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Mêlée"
     },
     {
       "clubId": "geneve",
@@ -20674,7 +20674,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Mêlée"
     },
     {
       "clubId": "geneve",
@@ -20682,7 +20682,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Anti-jeu"
     },
     {
       "clubId": "rumilly",
@@ -20706,7 +20706,7 @@
       "round": "J7",
       "fileName": "Export261101_RUM-SRCG_collectif.xml",
       "matchLabel": "Rumilly 11 VS 24 Genève - 01/11/2026 - 7 ème journée Nationale 2",
-      "motif": "Non renseignée"
+      "motif": "Maul"
     },
     {
       "clubId": "rumilly",
